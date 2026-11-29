@@ -1,0 +1,1 @@
+{"description":"One image summing up the world's news of Sunday 29 November 2026","engines":{"node":">=22"},"license":"MIT","name":"news-image-20261129","private":true,"scripts":{"render":"python3 render.py","start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
